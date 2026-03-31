@@ -1,71 +1,11 @@
 {
   "source": "../../packages/ui/src/styles/globals.css",
   "output": "./src/generated/colors.ts",
+  "tokensOutput": "./src/generated/tokens.ts",
   "nativewind": {
-    "cssOutput": "./src/global.css"
+    "cssOutput": "./src/global.css",
+    "generateTailwindColors": "./src/generated/tailwind-colors.js"
   },
-  "tokens": {
-    "output": "./src/generated/tokens.ts",
-    "radius": {
-      "baseVar": "--radius",
-      "prefix": "--radius-"
-    },
-    "spacing": {
-      "prefix": "--spacing-"
-    }
-  },
-  "themes": {
-    "light": {
-      "selector": ":root",
-      "tokens": {
-        "text": "--foreground",
-        "background": "--background",
-        "backgroundElement": "--muted",
-        "backgroundSelected": "--accent",
-        "textSecondary": "--muted-foreground",
-        "primary": "--primary",
-        "primaryForeground": "--primary-foreground",
-        "secondary": "--secondary",
-        "secondaryForeground": "--secondary-foreground",
-        "destructive": "--destructive",
-        "border": "--border",
-        "input": "--input",
-        "card": "--card",
-        "cardForeground": "--card-foreground",
-        "accent": "--accent",
-        "accentForeground": "--accent-foreground",
-        "popover": "--popover",
-        "popoverForeground": "--popover-foreground",
-        "ring": "--ring",
-        "muted": "--muted",
-        "mutedForeground": "--muted-foreground"
-      }
-    },
-    "dark": {
-      "selector": ".dark",
-      "tokens": {
-        "text": "--foreground",
-        "background": "--background",
-        "backgroundElement": "--muted",
-        "backgroundSelected": "--accent",
-        "textSecondary": "--muted-foreground",
-        "primary": "--primary",
-        "primaryForeground": "--primary-foreground",
-        "secondary": "--secondary",
-        "secondaryForeground": "--secondary-foreground",
-        "destructive": "--destructive",
-        "border": "--border",
-        "input": "--input",
-        "card": "--card",
-        "cardForeground": "--card-foreground",
-        "accent": "--accent",
-        "accentForeground": "--accent-foreground",
-        "popover": "--popover",
-        "popoverForeground": "--popover-foreground",
-        "ring": "--ring",
-        "muted": "--muted",
-        "mutedForeground": "--muted-foreground"
-      }
-    }
-  }
+  "ignoreColorPrefixes": ["--chart-", "--sidebar"],
+  "ignoreColorVars": ["--radius"]
 }

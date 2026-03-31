@@ -35,7 +35,7 @@ export function ComposePost() {
       <Avatar alt={user.displayName} className="h-10 w-10">
         <AvatarImage source={{ uri: user.avatar }} />
         <AvatarFallback>
-          <Text className="text-sm font-semibold text-text">
+          <Text className="text-sm font-semibold text-foreground">
             {user.displayName[0]}
           </Text>
         </AvatarFallback>
@@ -46,10 +46,10 @@ export function ComposePost() {
           value={content}
           onChangeText={setContent}
           placeholder="What's happening?"
-          placeholderTextColor={theme.textSecondary}
+          placeholderTextColor={theme.mutedForeground}
           multiline
           numberOfLines={3}
-          className="min-h-[60px] bg-transparent text-lg text-text"
+          className="min-h-[60px] bg-transparent text-lg text-foreground"
           style={{ textAlignVertical: "top" }}
         />
         <View className="flex-row justify-end border-t border-border pt-3">

@@ -13,8 +13,8 @@ export function WhoToFollow() {
   if (suggestedUsers.length === 0) return null;
 
   return (
-    <View className="rounded-2xl bg-background-element/50 p-4">
-      <Text className="mb-3 text-lg font-bold text-text">Who to follow</Text>
+    <View className="rounded-2xl bg-muted/50 p-4">
+      <Text className="mb-3 text-lg font-bold text-foreground">Who to follow</Text>
       {suggestedUsers.map((user) => (
         <View
           key={user.id}
@@ -28,7 +28,7 @@ export function WhoToFollow() {
             <Avatar alt={user.displayName} className="h-10 w-10">
               <AvatarImage source={{ uri: user.avatar }} />
               <AvatarFallback>
-                <Text className="text-sm font-semibold text-text">
+                <Text className="text-sm font-semibold text-foreground">
                   {user.displayName[0]}
                 </Text>
               </AvatarFallback>
@@ -41,13 +41,13 @@ export function WhoToFollow() {
               }
             >
               <Text
-                className="text-sm font-bold text-text"
+                className="text-sm font-bold text-foreground"
                 numberOfLines={1}
               >
                 {user.displayName}
               </Text>
             </Pressable>
-            <Text className="text-sm text-text-secondary" numberOfLines={1}>
+            <Text className="text-sm text-muted-foreground" numberOfLines={1}>
               @{user.username}
             </Text>
           </View>

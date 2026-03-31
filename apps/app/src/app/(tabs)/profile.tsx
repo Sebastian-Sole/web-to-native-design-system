@@ -22,7 +22,7 @@ export default function ProfileScreen() {
   if (!user) {
     return (
       <View className="flex-1 items-center justify-center bg-background">
-        <Text className="text-text-secondary">Not logged in</Text>
+        <Text className="text-muted-foreground">Not logged in</Text>
       </View>
     );
   }
@@ -40,17 +40,17 @@ export default function ProfileScreen() {
           <ProfileHeader user={user} />
           <View className="mt-4 flex-row border-b border-border">
             <View className="flex-1 items-center border-b-2 border-primary py-3">
-              <Text className="text-sm font-bold text-text">Posts</Text>
+              <Text className="text-sm font-bold text-foreground">Posts</Text>
             </View>
             <View className="flex-1 items-center py-3">
-              <Text className="text-sm text-text-secondary">Likes</Text>
+              <Text className="text-sm text-muted-foreground">Likes</Text>
             </View>
           </View>
         </View>
       }
       ListEmptyComponent={
         <View className="items-center py-10">
-          <Text className="text-text-secondary">No posts yet</Text>
+          <Text className="text-muted-foreground">No posts yet</Text>
         </View>
       }
       className="flex-1 bg-background"

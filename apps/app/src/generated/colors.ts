@@ -6,73 +6,64 @@
  */
 
 export type GeneratedThemeColors = {
-  readonly text: string;
   readonly background: string;
-  readonly backgroundElement: string;
-  readonly backgroundSelected: string;
-  readonly textSecondary: string;
+  readonly foreground: string;
+  readonly card: string;
+  readonly cardForeground: string;
+  readonly popover: string;
+  readonly popoverForeground: string;
   readonly primary: string;
   readonly primaryForeground: string;
   readonly secondary: string;
   readonly secondaryForeground: string;
+  readonly muted: string;
+  readonly mutedForeground: string;
+  readonly accent: string;
+  readonly accentForeground: string;
   readonly destructive: string;
   readonly border: string;
   readonly input: string;
-  readonly card: string;
-  readonly cardForeground: string;
-  readonly accent: string;
-  readonly accentForeground: string;
-  readonly popover: string;
-  readonly popoverForeground: string;
   readonly ring: string;
-  readonly muted: string;
-  readonly mutedForeground: string;
 };
 
 export const light: GeneratedThemeColors = {
-  text: "#090b0c",
   background: "#ffffff",
-  backgroundElement: "#f1f3f3",
-  backgroundSelected: "#f1f3f3",
-  textSecondary: "#67787c",
-  primary: "#fdc700",
+  foreground: "#090b0c",
+  card: "#ffffff",
+  cardForeground: "#090b0c",
+  popover: "#ffffff",
+  popoverForeground: "#090b0c",
+  primary: "#f7c900",
   primaryForeground: "#733e0a",
   secondary: "#f4f4f5",
   secondaryForeground: "#18181b",
-  destructive: "#e7000b",
-  border: "#e3e7e8",
-  input: "#e3e7e8",
-  card: "#ffffff",
-  cardForeground: "#090b0c",
-  accent: "#f1f3f3",
-  accentForeground: "#161b1d",
-  popover: "#ffffff",
-  popoverForeground: "#090b0c",
-  ring: "#9ca8ab",
   muted: "#f1f3f3",
   mutedForeground: "#67787c",
+  accent: "#f1f3f3",
+  accentForeground: "#161b1d",
+  destructive: "#e40015",
+  border: "#e3e7e8",
+  input: "#e3e7e8",
+  ring: "#9ca8ab",
 } as const;
 
 export const dark: GeneratedThemeColors = {
-  text: "#f9fbfb",
   background: "#090b0c",
-  backgroundElement: "#22292b",
-  backgroundSelected: "#22292b",
-  textSecondary: "#9ca8ab",
-  primary: "#ff0000",
+  foreground: "#f9fbfb",
+  card: "#161b1d",
+  cardForeground: "#f9fbfb",
+  popover: "#161b1d",
+  popoverForeground: "#f9fbfb",
+  primary: "#ef0027",
   primaryForeground: "#733e0a",
   secondary: "#27272a",
   secondaryForeground: "#fafafa",
-  destructive: "#ff6467",
-  border: "#ffffff1a",
-  input: "#ffffff26",
-  card: "#161b1d",
-  cardForeground: "#f9fbfb",
-  accent: "#22292b",
-  accentForeground: "#f9fbfb",
-  popover: "#161b1d",
-  popoverForeground: "#f9fbfb",
-  ring: "#67787c",
   muted: "#22292b",
   mutedForeground: "#9ca8ab",
+  accent: "#22292b",
+  accentForeground: "#f9fbfb",
+  destructive: "#ff6568",
+  border: "#ffffff1a",
+  input: "#ffffff26",
+  ring: "#67787c",
 } as const;

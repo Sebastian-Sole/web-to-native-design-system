@@ -32,9 +32,9 @@ const buttonTextVariants = cva("text-sm font-bold", {
   variants: {
     variant: {
       default: "text-primary-foreground",
-      outline: "text-text",
+      outline: "text-foreground",
       secondary: "text-secondary-foreground",
-      ghost: "text-text",
+      ghost: "text-foreground",
       destructive: "text-white",
     },
   },

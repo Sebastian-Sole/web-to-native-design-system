@@ -14,14 +14,14 @@ export default function TabsLayout() {
         headerStyle: {
           backgroundColor: colors.background,
         },
-        headerTintColor: colors.text,
+        headerTintColor: colors.foreground,
         headerTitleStyle: { fontWeight: "bold" },
         tabBarStyle: {
           backgroundColor: colors.background,
           borderTopColor: colors.border,
         },
         tabBarActiveTintColor: colors.primary,
-        tabBarInactiveTintColor: colors.textSecondary,
+        tabBarInactiveTintColor: colors.mutedForeground,
       }}
     >
       <Tabs.Screen

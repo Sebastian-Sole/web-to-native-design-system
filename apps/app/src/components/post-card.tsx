@@ -28,7 +28,7 @@ export function PostCard({ post }: { post: Post }) {
             source={{ uri: post.author.avatar }}
           />
           <AvatarFallback>
-            <Text className="text-sm font-semibold text-text">
+            <Text className="text-sm font-semibold text-foreground">
               {post.author.displayName[0]}
             </Text>
           </AvatarFallback>
@@ -37,7 +37,7 @@ export function PostCard({ post }: { post: Post }) {
 
       <View className="min-w-0 flex-1">
         {post.retweetedBy && (
-          <Text className="mb-1 text-xs text-text-secondary">
+          <Text className="mb-1 text-xs text-muted-foreground">
             {post.retweetedBy.displayName} retweeted
           </Text>
         )}
@@ -48,20 +48,20 @@ export function PostCard({ post }: { post: Post }) {
               router.push(`/profile/${post.author.username}` as never)
             }
           >
-            <Text className="text-sm font-bold text-text" numberOfLines={1}>
+            <Text className="text-sm font-bold text-foreground" numberOfLines={1}>
               {post.author.displayName}
             </Text>
           </Pressable>
-          <Text className="text-sm text-text-secondary" numberOfLines={1}>
+          <Text className="text-sm text-muted-foreground" numberOfLines={1}>
             @{post.author.username}
           </Text>
-          <Text className="text-text-secondary">&middot;</Text>
-          <Text className="text-sm text-text-secondary">
+          <Text className="text-muted-foreground">&middot;</Text>
+          <Text className="text-sm text-muted-foreground">
             {formatRelativeTime(post.createdAt)}
           </Text>
         </View>
 
-        <Text className="mt-1 text-sm leading-relaxed text-text">
+        <Text className="mt-1 text-sm leading-relaxed text-foreground">
           {post.content}
         </Text>
 
@@ -70,14 +70,14 @@ export function PostCard({ post }: { post: Post }) {
             icon="message-circle"
             count={post.repliesCount}
             activeColor="#3b82f6"
-            inactiveColor={theme.textSecondary}
+            inactiveColor={theme.mutedForeground}
           />
           <ActionButton
             icon="repeat"
             count={post.retweetsCount}
             active={post.isRetweeted}
             activeColor="#22c55e"
-            inactiveColor={theme.textSecondary}
+            inactiveColor={theme.mutedForeground}
             onPress={() => toggleRetweet(post.id)}
           />
           <ActionButton
@@ -85,14 +85,14 @@ export function PostCard({ post }: { post: Post }) {
             count={post.likesCount}
             active={post.isLiked}
             activeColor="#ec4899"
-            inactiveColor={theme.textSecondary}
+            inactiveColor={theme.mutedForeground}
             onPress={() => toggleLike(post.id)}
             filled={post.isLiked}
           />
           <ActionButton
             icon="share"
             activeColor="#3b82f6"
-            inactiveColor={theme.textSecondary}
+            inactiveColor={theme.mutedForeground}
           />
         </View>
       </View>

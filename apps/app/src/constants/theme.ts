@@ -6,7 +6,7 @@
 
 import { Platform } from 'react-native';
 import { light, dark, type GeneratedThemeColors } from '@/generated/colors';
-export { Radius, Spacing } from '@/generated/tokens';
+export * from '@/generated/tokens';
 
 export const Colors = { light, dark } as const;
 

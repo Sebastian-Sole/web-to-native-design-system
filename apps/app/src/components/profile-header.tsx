@@ -26,7 +26,7 @@ export function ProfileHeader({ user }: { user: User }) {
           <Avatar alt={user.displayName} className="h-28 w-28 border-4 border-background">
             <AvatarImage source={{ uri: user.avatar }} />
             <AvatarFallback>
-              <Text className="text-3xl font-bold text-text">
+              <Text className="text-3xl font-bold text-foreground">
                 {user.displayName[0]}
               </Text>
             </AvatarFallback>
@@ -45,19 +45,19 @@ export function ProfileHeader({ user }: { user: User }) {
         </View>
 
         <View className="mt-3">
-          <Text className="text-xl font-bold text-text">
+          <Text className="text-xl font-bold text-foreground">
             {user.displayName}
           </Text>
-          <Text className="text-text-secondary">@{user.username}</Text>
+          <Text className="text-muted-foreground">@{user.username}</Text>
         </View>
 
         {user.bio ? (
-          <Text className="mt-3 text-sm text-text">{user.bio}</Text>
+          <Text className="mt-3 text-sm text-foreground">{user.bio}</Text>
         ) : null}
 
         <View className="mt-3 flex-row flex-wrap gap-x-4 gap-y-1">
           {user.location ? (
-            <Text className="text-sm text-text-secondary">
+            <Text className="text-sm text-muted-foreground">
               {user.location}
             </Text>
           ) : null}
@@ -70,19 +70,19 @@ export function ProfileHeader({ user }: { user: User }) {
               </Text>
             </Pressable>
           ) : null}
-          <Text className="text-sm text-text-secondary">
+          <Text className="text-sm text-muted-foreground">
             Joined {joinedDate}
           </Text>
         </View>
 
         <View className="mt-3 flex-row gap-4">
-          <Text className="text-sm text-text">
+          <Text className="text-sm text-foreground">
             <Text className="font-bold">{formatNumber(user.followingCount)}</Text>{" "}
-            <Text className="text-text-secondary">Following</Text>
+            <Text className="text-muted-foreground">Following</Text>
           </Text>
-          <Text className="text-sm text-text">
+          <Text className="text-sm text-foreground">
             <Text className="font-bold">{formatNumber(user.followersCount)}</Text>{" "}
-            <Text className="text-text-secondary">Followers</Text>
+            <Text className="text-muted-foreground">Followers</Text>
           </Text>
         </View>
       </View>

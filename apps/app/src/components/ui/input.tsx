@@ -7,7 +7,7 @@ const Input = React.forwardRef<TextInput, TextInputProps & { className?: string 
     <TextInput
       ref={ref}
       className={cn(
-        "h-10 rounded-full border border-input bg-background-element px-4 text-sm text-text placeholder:text-text-secondary",
+        "h-10 rounded-full border border-input bg-muted px-4 text-sm text-foreground placeholder:text-muted-foreground",
         className,
       )}
       {...props}
