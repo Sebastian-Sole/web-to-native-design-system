@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AUTO-GENERATED theme variables — do not edit above this line */
+
+:root {
+  --text: #090b0c;
+  --background: #ffffff;
+  --background-element: #f1f3f3;
+  --background-selected: #f1f3f3;
+  --text-secondary: #67787c;
+  --primary: #fdc700;
+  --primary-foreground: #733e0a;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #18181b;
+  --destructive: #e7000b;
+  --border: #e3e7e8;
+  --input: #e3e7e8;
+  --card: #ffffff;
+  --card-foreground: #090b0c;
+  --accent: #f1f3f3;
+  --accent-foreground: #161b1d;
+  --popover: #ffffff;
+  --popover-foreground: #090b0c;
+  --ring: #9ca8ab;
+  --muted: #f1f3f3;
+  --muted-foreground: #67787c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #f9fbfb;
+    --background: #090b0c;
+    --background-element: #22292b;
+    --background-selected: #22292b;
+    --text-secondary: #9ca8ab;
+    --primary: #f0b100;
+    --primary-foreground: #733e0a;
+    --secondary: #27272a;
+    --secondary-foreground: #fafafa;
+    --destructive: #ff6467;
+    --border: #ffffff1a;
+    --input: #ffffff26;
+    --card: #161b1d;
+    --card-foreground: #f9fbfb;
+    --accent: #22292b;
+    --accent-foreground: #f9fbfb;
+    --popover: #161b1d;
+    --popover-foreground: #f9fbfb;
+    --ring: #67787c;
+    --muted: #22292b;
+    --muted-foreground: #9ca8ab;
+  }
+}
