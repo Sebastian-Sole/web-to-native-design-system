@@ -1,11 +1,12 @@
 /**
  * Theme constants for the mobile app.
- * Colors are generated from the web app's CSS variables.
+ * Colors and tokens are generated from the web app's CSS variables.
  * To regenerate: pnpm generate:theme
  */
 
 import { Platform } from 'react-native';
 import { light, dark, type GeneratedThemeColors } from '@/generated/colors';
+export { Radius, Spacing } from '@/generated/tokens';
 
 export const Colors = { light, dark } as const;
 
@@ -35,16 +36,6 @@ export const Fonts = Platform.select({
     mono: 'var(--font-mono)',
   },
 });
-
-export const Spacing = {
-  half: 2,
-  one: 4,
-  two: 8,
-  three: 16,
-  four: 24,
-  five: 32,
-  six: 64,
-} as const;
 
 export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
 export const MaxContentWidth = 800;

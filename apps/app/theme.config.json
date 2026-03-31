@@ -4,6 +4,16 @@
   "nativewind": {
     "cssOutput": "./src/global.css"
   },
+  "tokens": {
+    "output": "./src/generated/tokens.ts",
+    "radius": {
+      "baseVar": "--radius",
+      "prefix": "--radius-"
+    },
+    "spacing": {
+      "prefix": "--spacing-"
+    }
+  },
   "themes": {
     "light": {
       "selector": ":root",

@@ -59,7 +59,7 @@ export const dark: GeneratedThemeColors = {
   backgroundElement: "#22292b",
   backgroundSelected: "#22292b",
   textSecondary: "#9ca8ab",
-  primary: "#f0b100",
+  primary: "#ff0000",
   primaryForeground: "#733e0a",
   secondary: "#27272a",
   secondaryForeground: "#fafafa",

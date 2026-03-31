@@ -16,6 +16,15 @@
     "typecheck": {
       "dependsOn": ["^typecheck"]
     },
+    "generate:theme": {
+      "inputs": [
+        "../../packages/ui/src/styles/globals.css",
+        "theme.config.json"
+      ],
+      "outputs": [
+        "src/generated/**"
+      ]
+    },
     "dev": {
       "cache": false,
       "persistent": true
